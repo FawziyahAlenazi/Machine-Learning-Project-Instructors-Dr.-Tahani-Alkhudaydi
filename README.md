@@ -186,7 +186,7 @@ The required repository deliverables are the completed notebook (`.ipynb`) with 
 **Institution:** University of Tabuk, Tabuk, Saudi Arabia
 
 Team members:
-Fawziyah Zaid Alenazi
-RAGHAD HAMOUD ALANAZI
-Shatha Abdulkarim Alderaan
-Wahaj Khaled alanazi
+**Fawziyah Zaid Alenazi**
+**RAGHAD HAMOUD ALANAZI**
+**Shatha Abdulkarim Alderaan**
+**Wahaj Khaled alanazi**
