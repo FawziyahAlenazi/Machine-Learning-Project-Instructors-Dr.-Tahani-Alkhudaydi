@@ -187,9 +187,8 @@ The required repository deliverables are the completed notebook (`.ipynb`) with 
 
 | No. | Team member | Student ID |
 |---:|---|---|
-| 1 | [Student 1 full name] | [Student ID] |
-| 2 | [Student 2 full name] | [Student ID] |
-| 3 | [Student 3 full name] | [Student ID] |
-| 4 | [Student 4 full name] | [Student ID] |
-
+| 1 | [Fawziyah Zaid Alenazi] |
+| 2 | [RAGHAD HAMOUD ALANAZI] |
+| 3 | [Shatha Abdulkarim Alderaan] |
+| 4 | [Wahaj Khaled alanazi] |
 *Replace the bracketed entries with the final team information before submission.*
