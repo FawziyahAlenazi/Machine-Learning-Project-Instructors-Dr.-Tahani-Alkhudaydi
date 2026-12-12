@@ -1,0 +1,18 @@
+# CSC 603 Machine Learning Project — EuroSAT
+# Runtime versions recorded in the submitted notebook:
+numpy==2.4.6
+scikit-learn==1.6.1
+scikit-image==0.25.2
+torch==2.14.1
+
+# Additional direct dependencies used by the notebook.
+# The notebook now logs their exact versions on the next sequential Colab run.
+# Pin these entries after that run using the printed runtime audit.
+torchvision
+transformers
+scipy
+pandas
+matplotlib
+Pillow
+tqdm
+
